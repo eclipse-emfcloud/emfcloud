@@ -9,8 +9,8 @@ For more information, please visit the [EMF Cloud website](https://eclipse.dev/e
 <div align="center">
   <a href="https://eclipse-emfcloud.github.io/hydranium/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://eclipse.dev/emfcloud/assets/img/shots/demo-workbench-dark.webp">
-      <img src="https://eclipse.dev/emfcloud/assets/img/shots/demo-workbench-light.webp" alt="The order-flow demo: text, diagram and form editors on one workspace, with the server log of the web worker below." width="85%">
+      <source media="(prefers-color-scheme: dark)" srcset="images/demo-workbench-dark.webp">
+      <img src="images/demo-workbench-light.webp" alt="The order-flow demo: text, diagram and form editors on one workspace, with the server log of the web worker below." width="85%">
     </picture>
   </a>
   <br/>
